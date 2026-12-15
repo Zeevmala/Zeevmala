@@ -1,6 +1,6 @@
 # Ze'ev Malachi
 
-Geospatial engineer moving into Earth observation and GeoAI. Nine years of national-scale GIS in Israel: the Survey of Israel (national tide-gauge network, coastal QA), Netivei Israel, and now Israel's national digital planning system at iPlan. M.A. in GIS, Bar-Ilan University.
+Geospatial engineer moving into Earth observation and GeoAI. Nine years of national-scale GIS in Israel: the Survey of Israel (national tide-gauge network, coastal QA), Netivei Israel, and now Israel's national digital planning system at iPlan. M.A. in Geography and Environmental Studies (Geographic Information Technologies track), Bar-Ilan University.
 
 I build reproducible raster and vector pipelines in Python, and I measure the output against data the pipeline never saw.
 
