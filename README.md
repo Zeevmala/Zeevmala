@@ -4,6 +4,8 @@ Geospatial engineer moving into Earth observation and GeoAI. Nine years of natio
 
 I build reproducible raster and vector pipelines in Python, and I measure the output against data the pipeline never saw.
 
+Most of the code in these repositories is written by AI coding agents. I set the problem, approve each design, decide what gets measured and approve each merge.
+
 ## Selected work
 
 | Project | What it shows |
