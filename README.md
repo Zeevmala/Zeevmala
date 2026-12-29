@@ -15,7 +15,7 @@ I build reproducible raster and vector pipelines in Python, and I measure the ou
 
 ## In progress
 
-**Israel coastline change.** How the Mediterranean shoreline moves from Rosh HaNikra to Zikim since 2017, from Sentinel-2 with AlphaEarth embeddings and a fine-tuned Prithvi segmentation model, with transect rates and stated uncertainty. The repository is private for now.
+**Israel coastline change.** Planned: how the Mediterranean shoreline moves from Rosh HaNikra to Zikim since 2017, from Sentinel-2, with a trained segmentation model measured against a water-index baseline, and transect rates with stated uncertainty. The data-ingest design is approved and the first code is written (CRS handling, area of interest, STAC search, COG reads); no scene has been processed yet. The repository is private for now.
 
 ## Also built
 
